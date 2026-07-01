@@ -1,0 +1,26 @@
+!!!!SEGMENT:
+!!!OTL: ZdPoDAKZmnM
+**kern	**text
+*part1	*part1
+*staff1	*staff1
+*clefG2	*
+*k[]	*
+*C:	*
+*M4/4	*
+*MM175	*
+=1	=1
+4.dd	D:maj
+4.dd	D:sus4
+8cc#L	.
+8ddJ	.
+=2	=2
+8dd	D:maj
+4a	.
+4.a	.
+4a	.
+=3	=3
+4.b	E:min7
+4.b	.
+4cc#	.
+=	=
+*-	*-

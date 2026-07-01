@@ -1,0 +1,26 @@
+!!!!SEGMENT:
+!!!OTL: WeglBRRJorY
+**kern	**text
+*part1	*part1
+*staff1	*staff1
+*clefG2	*
+*k[]	*
+*C:	*
+*M4/4	*
+*MM80	*
+=1	=1
+2gg[	G:min
+4gg]	F:maj
+4a	.
+=2	=2
+4a	D#:maj7
+4dd[	.
+4dd]	D:sus4
+4a	.
+=3	=3
+2dd[	G:min
+4dd]	F:maj7
+8dd#L	.
+8ddJ	.
+=	=
+*-	*-
